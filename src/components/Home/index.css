@@ -1,0 +1,45 @@
+.home-container {
+  min-height: 100vh;
+  background-color: #f8f8f8;
+}
+.tabs-list-container {
+  display: flex;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  overflow-x: auto;
+  background-color: white;
+  border-bottom: 1px solid #e2e8f0;
+}
+.tabs-list-container::-webkit-scrollbar {
+  display: none;
+}
+.tab-item {
+  margin: 0;
+}
+.tab-button {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 15px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #64748b;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.active-tab {
+  color: #e02828;
+  border-bottom: 2px solid #e02828;
+}
+.dishes-list-container {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}

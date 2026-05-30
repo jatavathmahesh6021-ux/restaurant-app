@@ -1,0 +1,171 @@
+.dish-card {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.dish-info-section {
+  display: flex;
+  gap: 15px;
+  flex: 1;
+}
+
+/* Dietary Icon (Veg/Non-Veg) */
+.dietary-icon {
+  width: 18px;
+  height: 18px;
+  border: 2px solid;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 3px;
+  border-radius: 2px;
+}
+
+.dietary-icon.veg {
+  border-color: #0f8a65;
+}
+.dietary-icon.veg .circle {
+  background-color: #0f8a65;
+}
+.dietary-icon.non-veg {
+  border-color: #e31837;
+}
+.dietary-icon.non-veg .circle {
+  background-color: #e31837;
+}
+
+.circle {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.dish-details {
+  flex: 1;
+}
+
+.dish-name {
+  font-size: 18px;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.dish-price {
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.dish-description {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 15px;
+  max-width: 90%;
+  line-height: 1.4;
+}
+
+.action-area {
+  margin-top: 10px;
+}
+
+.counter-btn-group {
+  display: inline-flex;
+  align-items: center;
+  background-color: #4caf50;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.counter-btn-group button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 18px;
+  width: 35px;
+  height: 30px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.counter-btn-group button:hover {
+  background-color: #45a049;
+}
+
+.counter-btn-group .quantity {
+  color: white;
+  padding: 0 10px;
+  font-weight: bold;
+  min-width: 20px;
+  text-align: center;
+}
+
+.customizations-text {
+  color: #ff9800;
+  font-size: 13px;
+  margin-top: 8px;
+  font-weight: 500;
+}
+
+.not-available-text {
+  color: #e31837;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.dish-visual-section {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 25px;
+  min-width: 200px;
+  justify-content: flex-end;
+}
+
+.calories-text {
+  color: #f28b00;
+  font-weight: bold;
+  white-space: nowrap;
+  margin-top: 5px;
+}
+
+.dish-image {
+  width: 140px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+@media screen and (max-width: 768px) {
+  .dish-card {
+    flex-direction: column;
+  }
+
+  .dish-visual-section {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 15px;
+    margin-top: 20px;
+    padding-left: 33px;
+  }
+
+  .dish-image {
+    width: 100%;
+    height: 200px;
+  }
+
+  .calories-text {
+    margin-top: 0;
+  }
+}
+.counter-btn-group .quantity {
+  color: white;
+  padding: 0 10px;
+  font-weight: bold;
+  min-width: 20px;
+  text-align: center;
+  margin: 0; 
+}

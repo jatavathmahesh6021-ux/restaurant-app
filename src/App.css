@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+}
+.app-container {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f8f8f8;
+  min-height: 100vh;
+}
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 5%;
+  background-color: #ffffff;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+}
+.restaurant-name {
+  color: #333333;
+  font-size: 24px;
+}
+.cart-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.my-orders-text {
+  font-weight: 500;
+  color: #555555;
+}
+.cart-count {
+  background-color: #e02828;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+.tabs-container {
+  display: flex;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  overflow-x: auto;
+  background-color: white;
+  border-bottom: 1px solid #ccc;
+}
+.tabs-container::-webkit-scrollbar {
+  display: none;
+}
+.tab-btn {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 15px 20px;
+  font-size: 16px;
+  color: #64748b;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.active-tab {
+  color: #e02828;
+  border-bottom: 2px solid #e02828;
+}
+.dishes-container {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+.dish-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 5%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+.dish-details {
+  width: 65%;
+}
+.dish-name {
+  font-size: 18px;
+  margin: 0;
+}
+.dish-price {
+  font-weight: bold;
+}
+.dish-description {
+  color: #64748b;
+}
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  background-color: #22c55e;
+  width: fit-content;
+  border-radius: 20px;
+  padding: 4px 10px;
+  margin-top: 10px;
+}
+.control-btn {
+  background-color: transparent;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+.quantity-text {
+  color: white;
+  font-weight: bold;
+  margin: 0 15px;
+}
+.not-available-text {
+  color: #e02828;
+  font-weight: 500;
+}
+.customizations-text {
+  color: #e02828;
+  font-size: 12px;
+}
+.dish-calories-image {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+.dish-calories {
+  color: #f59e0b;
+  font-weight: bold;
+  white-space: nowrap;
+}
+.dish-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
